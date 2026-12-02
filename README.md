@@ -26,6 +26,7 @@
 | 1 | Difference Between KDD and Data Mining | [📄 View](Assignment1.md) |
 | 2 | Difference Between Structured Dataset and Unstructured Dataset | [📄 View](Assignment2.md) |
 | 3 | Normalization and Standardization in Data Science | [📄 View](Assignment3.md) |
+| 5 | Probability Density Function (PDF) and Cumulative Distribution Function (CDF) | [📄 View](Assignment5.md) |
 
 ---
 
@@ -36,7 +37,11 @@ DSAA_Arpan_Adhikari/
 ├── README.md
 ├── Assignment1.md
 ├── Assignment2.md
-└── Assignment3.md
+├── Assignment3.md
+├── Assignment5.md
+└── images/
+    ├── pdf_graph.svg
+    └── cdf_graph.svg
 ```
 
 ---
