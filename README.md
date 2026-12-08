@@ -30,6 +30,7 @@
 | 5 | Probability Density Function (PDF) and Cumulative Distribution Function (CDF) | [📄 View](Assignment5.md) |
 | 6 | Point Biserial Correlation with Numerical Example | [📄 View](Assignment6.md) |
 | 7 | Analysis of Variance (ANOVA) | [📄 View](Assignment7.md) |
+| 8 | Numericals on P-value, T-value and Chi-Square Test | [📄 View](Assignment8.pdf) |
 
 ---
 
@@ -39,6 +40,7 @@
 DSAA_Arpan_Adhikari/
 ├── README.md
 ├── AssignmentN.md   # one file per assignment
+├── Assignment8.pdf  # numericals (PDF)
 └── images/          # graphs used in the assignments
 ```
 
