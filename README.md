@@ -28,6 +28,7 @@
 | 3 | Normalization and Standardization in Data Science | [📄 View](Assignment3.md) |
 | 4 | Difference Between Normal Distribution and Binomial Distribution | [📄 View](Assignment4.md) |
 | 5 | Probability Density Function (PDF) and Cumulative Distribution Function (CDF) | [📄 View](Assignment5.md) |
+| 6 | Point Biserial Correlation with Numerical Example | [📄 View](Assignment6.md) |
 
 ---
 
