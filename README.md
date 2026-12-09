@@ -31,6 +31,7 @@
 | 6 | Point Biserial Correlation with Numerical Example | [📄 View](Assignment6.md) |
 | 7 | Analysis of Variance (ANOVA) | [📄 View](Assignment7.md) |
 | 8 | Numericals on P-value, T-value and Chi-Square Test | [📄 View](Assignment8.pdf) |
+| 9 | Linear Regression | [📄 View](Assignment9.md) |
 
 ---
 
