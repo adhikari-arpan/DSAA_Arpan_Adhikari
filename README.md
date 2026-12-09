@@ -32,6 +32,7 @@
 | 7 | Analysis of Variance (ANOVA) | [📄 View](Assignment7.md) |
 | 8 | Numericals on P-value, T-value and Chi-Square Test | [📄 View](Assignment8.pdf) |
 | 9 | Linear Regression | [📄 View](Assignment9.md) |
+| 10 | Numerical on Multivariate Linear Regression | [📄 View](Assignment10.pdf) |
 
 ---
 
@@ -42,6 +43,7 @@ DSAA_Arpan_Adhikari/
 ├── README.md
 ├── AssignmentN.md   # one file per assignment
 ├── Assignment8.pdf  # numericals (PDF)
+├── Assignment10.pdf # numerical (PDF)
 └── images/          # graphs used in the assignments
 ```
 
